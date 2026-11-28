@@ -1,0 +1,22 @@
+{
+  "wheel_id": 997,
+  "structure": "umbrella",
+  "slug": "thechildcarenearme-110",
+  "project": "childcare-services-australia-planning-guide-c93d7967defb5962dd1",
+  "parent_t1_ref": "thechildcarenearme-154",
+  "node_role": "feeder",
+  "money_target": "thechildcarenearme.com.au",
+  "primary_kw": "childcare services australia planning guide",
+  "intended_url": "http://childcare-services-australia-planning-guide-c93d7967defb5962dd1.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "0820fe6947a86a82",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/childcare-services-australia-faq-241029ee674b8887c57dced04ffd39/",
+      "anchor": "childcare services australia faq explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
